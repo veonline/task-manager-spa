@@ -1,11 +1,17 @@
 <template>
   <h1>Lista dei Task</h1>
 
-  <RouterView v-slot="{ Component, route }">
+  <!-- <RouterView v-slot="{ Component, route }">
     <component :is="Component" v-if="route.name === 'tasks' || route.name === 'task:start'" v-model="newTaskTitle" />
     <component :is="Component" v-else-if="route.name === 'task:new'" :task-title="newTaskTitle" />
     <component :is="Component" v-else />
-  </RouterView>
+  </RouterView> -->
+
+  <section>
+    <div class="task-input">
+      <button @click="createNewTask">Aggiungi nuovo task</button>
+    </div>
+  </section>
 
   <section class="task-list">
 
@@ -49,12 +55,17 @@ export default defineComponent({
 
     const newTaskTitle = ref('')
 
+    function createNewTask() {
+      router.push({ name: "task:new" })
+    }
+
     return {
       tasks,
       toggleTask,
       deleteTask,
       goToTaskDetails,
-      newTaskTitle
+      newTaskTitle,
+      createNewTask
     }
   }
 })

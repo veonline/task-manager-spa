@@ -16,7 +16,7 @@
         <textarea v-model="task.description"></textarea>
       </label>
     </div>
-    <div>
+    <div class="task-input">
       <button @click="goBack">Annulla</button>
       <button @click="save">Salva</button>
     </div>

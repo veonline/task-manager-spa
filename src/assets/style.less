@@ -257,3 +257,37 @@ Riga task (Flexbox) */
     background-color: #eee;
 
 }
+
+
+.task-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  >div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  label {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    font-weight: 600;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    font: inherit;
+  }
+
+  textarea {
+    min-height: 120px;
+    resize: vertical;
+  }
+}

@@ -67,7 +67,7 @@ export default defineComponent({
 
 </script>
 
-<style lang="less">
+<style scoped lang="less">
 .task-detail {
   display: flex;
   flex-direction: column;
